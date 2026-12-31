@@ -15,7 +15,7 @@ export const site = {
 
 export const intro = [
   "I am a Cloud Full Stack Developer at Pacific Life, building React and Material UI applications and AWS infrastructure with Terraform. I earned my Master of Software Engineering from UC Irvine in December 2026.",
-  "Most of what I work on has a verification problem at the middle of it. An agent that answers from documents has to be checked against those documents. A booking that reaches a sheet has to be the same booking that reaches the client. The work below is mostly about closing those gaps and proving they are closed.",
+  "Most of what I work on has a verification problem at the middle of it. An agent that answers from documents has to be checked against those documents. A booking that gets saved has to be the same booking that reaches the client. The work below is mostly about closing those gaps and proving they are closed.",
 ] as const;
 
 export const stack = [
@@ -35,6 +35,7 @@ export const stack = [
       "DynamoDB",
       "S3",
       "CloudFront",
+      "Terraform",
       "Cloudflare Pages",
       "Vercel",
     ],
