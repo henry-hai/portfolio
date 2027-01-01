@@ -132,15 +132,33 @@ export const projects: Project[] = [
     stack: ["Python", "Monte Carlo", "Kalshi API", "Cloudflare Pages", "Workers KV", "pytest"],
     repo: "https://github.com/henry-hai/fairmark",
     live: "https://fairmark-app.pages.dev",
-    note: "The public site reads demo data only, through an endpoint that cannot reach anything else. A Python poller feeds it with batched, rate-limit-aware calls and 129 tests behind it.",
-    // Only the pricing table. The other captures show stakes and results,
-    // which is not what this card is about.
+    note: "The public site reads demo data only, through an endpoint that cannot reach anything else. A Python poller feeds it with batched, rate-limit-aware calls and 144 tests behind it.",
+    // The pricing view only. The slips and results on the demo show stakes and
+    // profit, which is not what this card is about.
     shots: [
       {
-        src: "/shots/fairmark/price-vs-fair.jpg",
+        src: "/shots/fairmark/01-home.jpg",
+        alt: "The demo's opening screen, a pricing and risk engine for prediction markets",
+        w: 2160,
+        h: 660,
+      },
+      {
+        src: "/shots/fairmark/02-price-vs-fair.jpg",
         alt: "Each market's Kalshi price beside the sportsbook price and the no-vig fair value, with the fee and the edge after fees",
-        w: 1440,
-        h: 1744,
+        w: 2160,
+        h: 1290,
+      },
+      {
+        src: "/shots/fairmark/03-light-mode.jpg",
+        alt: "The same pricing table in light mode",
+        w: 2160,
+        h: 1290,
+      },
+      {
+        src: "/shots/fairmark/04-phone.jpg",
+        alt: "The pricing table on a phone, one card per market",
+        w: 975,
+        h: 2000,
       },
     ],
   },
